@@ -1,0 +1,92 @@
+@media (max-width: 640px) {
+  .invitation-canvas {
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .section-block {
+    padding: 2rem 1.05rem;
+  }
+
+  .hero-section {
+    padding: 2.1rem 0.35rem 1.35rem;
+  }
+
+  .hero-frame-wrapper {
+    width: 98%;
+  }
+
+  .opening-card {
+    max-width: 348px;
+    min-height: 490px;
+    padding: 3rem 1.5rem;
+  }
+
+  .side-floral-left,
+  .side-floral-right {
+    width: 96px;
+  }
+
+  .side-floral-left {
+    left: -34px;
+  }
+
+  .side-floral-right {
+    right: -34px;
+  }
+
+  .opening-corner-img {
+    width: 132px;
+  }
+
+  .carousel-stage {
+    height: 292px;
+  }
+
+  .carousel-card.is-portrait {
+    width: 58vw;
+    height: 272px;
+  }
+
+  .carousel-card.is-landscape {
+    width: 80vw;
+    height: 228px;
+  }
+
+  .carousel-nav-btn {
+    display: none;
+  }
+
+  .music-fab {
+    width: 46px;
+    height: 46px;
+    right: 14px;
+    bottom: 16px;
+  }
+
+  .music-tooltip {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .invitation-canvas {
+    margin: 1.5rem auto;
+    border-radius: 18px;
+    border: 1px solid rgba(237, 213, 171, 0.14);
+  }
+
+  .carousel-stage {
+    height: 356px;
+  }
+
+  .carousel-card.is-portrait {
+    width: 256px;
+    height: 332px;
+  }
+
+  .carousel-card.is-landscape {
+    width: 392px;
+    height: 280px;
+  }
+}
