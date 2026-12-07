@@ -105,13 +105,13 @@ export function OpeningCardCorners() {
   return (
     <>
       <img
-        src="/images/ornaments/floral-corner.png"
+        src="images/ornaments/floral-corner.png"
         alt=""
         aria-hidden="true"
         className="opening-corner-img top-left"
       />
       <img
-        src="/images/ornaments/floral-corner.png"
+        src="images/ornaments/floral-corner.png"
         alt=""
         aria-hidden="true"
         className="opening-corner-img bottom-right"
@@ -123,7 +123,7 @@ export function OpeningCardCorners() {
 export function OrnateBaroqueFrame() {
   return (
     <img
-      src="/images/ornaments/baroque-frame.png"
+      src="images/ornaments/baroque-frame.png"
       alt=""
       aria-hidden="true"
       className="baroque-frame-img"
@@ -135,7 +135,7 @@ export function FloralHorizontalDivider() {
   return (
     <div className="ornate-divider-wrap">
       <img
-        src="/images/ornaments/floral-divider.png"
+        src="images/ornaments/floral-divider.png"
         alt=""
         aria-hidden="true"
         className="floral-divider-img"
@@ -149,7 +149,7 @@ export function SideFloralCluster({ side = 'left' }) {
 
   return (
     <img
-      src="/images/ornaments/floral-corner.png"
+      src="images/ornaments/floral-corner.png"
       alt=""
       aria-hidden="true"
       className={isRight ? 'side-floral-right' : 'side-floral-left'}
@@ -166,12 +166,12 @@ export function CornerFlourishPair() {
   return (
     <div className="corner-pair-wrap" aria-hidden="true">
       <img
-        src="/images/ornaments/floral-corner.png"
+        src="images/ornaments/floral-corner.png"
         alt=""
         className="corner-flourish-img left"
       />
       <img
-        src="/images/ornaments/floral-corner.png"
+        src="images/ornaments/floral-corner.png"
         alt=""
         className="corner-flourish-img right"
       />
@@ -224,7 +224,7 @@ export function FooterGarland() {
   return (
     <div className="footer-bottom-garland" aria-hidden="true">
       <img
-        src="/images/ornaments/floral-divider.png"
+        src="images/ornaments/floral-divider.png"
         alt=""
         className="footer-garland-img"
       />

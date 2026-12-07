@@ -66,7 +66,7 @@ export const weddingData = {
   },
 
   heroImage: {
-    src: '/images/couple-hero.jpg',
+    src: 'images/couple-hero.jpg',
     alt: 'Ajay Utekar and Apeksha More in traditional attire',
     objectPosition: 'center 25%'
   },
@@ -74,7 +74,7 @@ export const weddingData = {
   gallery: [
     {
       id: 'beach-evening',
-      src: '/images/gallery-beach-evening.jpg',
+      src: 'images/gallery-beach-evening.jpg',
       alt: 'Ajay and Apeksha by the sea at dusk',
       caption: 'By the Twilight Shore',
       orientation: 'landscape',
@@ -82,7 +82,7 @@ export const weddingData = {
     },
     {
       id: 'beach-blue',
-      src: '/images/gallery-beach-blue.jpg',
+      src: 'images/gallery-beach-blue.jpg',
       alt: 'Ajay and Apeksha embracing on the beach',
       caption: 'Ocean Breeze & Smiles',
       orientation: 'portrait',
@@ -90,7 +90,7 @@ export const weddingData = {
     },
     {
       id: 'swing-garden',
-      src: '/images/gallery-swing-garden.jpg',
+      src: 'images/gallery-swing-garden.jpg',
       alt: 'Ajay and Apeksha seated together on a wooden garden swing',
       caption: 'Moments of Togetherness',
       orientation: 'landscape',
@@ -98,7 +98,7 @@ export const weddingData = {
     },
     {
       id: 'closeup-portrait',
-      src: '/images/gallery-closeup-portrait.jpg',
+      src: 'images/gallery-closeup-portrait.jpg',
       alt: 'Close-up portrait of Apeksha leaning warmly against Ajay',
       caption: 'Forever Begins Here',
       orientation: 'portrait',
@@ -106,7 +106,7 @@ export const weddingData = {
     },
     {
       id: 'golden-profile',
-      src: '/images/couple-hero.jpg',
+      src: 'images/couple-hero.jpg',
       alt: 'Ajay and Apeksha gazing warmly into each other’s eyes',
       caption: 'Written in the Stars',
       orientation: 'portrait',
@@ -116,9 +116,9 @@ export const weddingData = {
 
   audio: {
     // Optional custom MP3 override if placed at public/audio/wedding-music.mp3
-    src: '/audio/wedding-music.mp3',
+    src: 'audio/wedding-music.mp3',
     // Clean instrumental loop (3.8s to 56.2s) from the reference track
-    fallbackMediaSrc: '/audio/wedding-theme.mp4',
+    fallbackMediaSrc: 'audio/wedding-theme.mp4',
     clipStart: 3.8,
     clipEnd: 56.2,
     youtubeUrl: 'https://www.youtube.com/watch?v=kN6JdDYHuY0',
